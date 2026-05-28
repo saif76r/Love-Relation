@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "942934220465",
+    "project_id": "love-41f34",
+    "storage_bucket": "love-41f34.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:942934220465:android:f03934dd8bad13cc04cc90",
+        "android_client_info": {
+          "package_name": "com.scarletshadow909.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbls6WoTKtmnT_Tk-I6m4iDfPyYK4Z6VY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
